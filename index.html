@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smart Assignment Reminder</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<h1>Smart Assignment Reminder</h1>
+<p>Track your assignments and never miss deadlines</p>
+</header>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#add">Add Assignment</a>
+<a href="#list">Assignment List</a>
+<button onclick="toggleTheme()">🌙 Theme</button>
+</nav>
+
+<div class="container">
+
+<section id="home" class="card">
+<h2>Welcome</h2>
+<p>This web app helps students organize and manage their assignments.</p>
+</section>
+
+<section id="add" class="card">
+
+<h2>Add Assignment</h2>
+
+<input type="text" id="title" placeholder="Assignment Title">
+<input type="text" id="subject" placeholder="Subject">
+<input type="date" id="deadline">
+
+<button onclick="addAssignment()">Add Assignment</button>
+
+</section>
+
+<section id="list" class="card">
+
+<h2>Assignments</h2>
+
+<input type="text" id="search" placeholder="Search assignment..." onkeyup="searchAssignment()">
+
+<table>
+<thead>
+<tr>
+<th>Title</th>
+<th>Subject</th>
+<th>Deadline</th>
+<th>Action</th>
+</tr>
+</thead>
+
+<tbody id="assignmentTable"></tbody>
+
+</table>
+
+</section>
+
+</div>
+
+<footer>
+<p>Assignment Reminder © 2026</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
